@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>dadaverver2 — index</title>
-  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
@@ -15,13 +15,13 @@
         dadaverver2
       </a>
       <nav class="nav-links">
-        <a href="/index.html" class="active">home</a>
-        <a href="/units.html" class="nav-ext">units</a>
-        <a href="/macro.html" class="nav-ext">macro</a>
-        <a href="/lab.html" class="nav-ext">lab</a>
-        <a href="/setup.html" class="nav-ext">setup</a>
-        <a href="/devlog.html" class="nav-ext">devlog</a>
-        <a href="/contact.html" class="nav-ext">contact</a>
+        <a href="index.html" class="active">home</a>
+        <a href="units.html" class="nav-ext">units</a>
+        <a href="macro.html" class="nav-ext">macro</a>
+        <a href="lab.html" class="nav-ext">lab</a>
+        <a href="setup.html" class="nav-ext">setup</a>
+        <a href="devlog.html" class="nav-ext">devlog</a>
+        <a href="contact.html" class="nav-ext">contact</a>
         <button class="mode-btn" id="modeToggle" onclick="toggleMode()">mode: dark</button>
       </nav>
     </div>
@@ -32,25 +32,25 @@
     <section class="hero">
       <div class="hero-left">
         <div class="meta-strip">
-          <span>HANDLE: <strong>dadaverver2</strong></span>
-          <span>STACK: <strong>LuaU / Python / Blender</strong></span>
-          <span>STATUS: <strong>Actief in dev</strong></span>
+          <span>NAAM: <strong>Dauwe (dadaverver2)</strong></span>
+          <span>RICHTING: <strong>5GWIA</strong></span>
+          <span>STACK: <strong>TypeScript / LuaU / Python / Blender</strong></span>
         </div>
 
-        <h1>Gameplay-systemen,<br>automatisering & 3D.</h1>
+        <h1>AI-tools, gameplay-systemen<br>&amp; automatisering.</h1>
 
         <p class="hero-copy">
-          Ik bouw aan een <strong>Roblox strategiegame</strong> die de schaal van <em>Civilization</em> combineert met squad-tactieken uit <em>Company of Heroes</em>. Daarnaast ontwikkel ik een computer-vision <strong>BSS macro in Python</strong>, de token-efficiënte Obsidian AI-plugin <strong>Gemini Turbo Scribe</strong> in TypeScript, en modelleer ik low-poly voertuigen en terrein in <strong>Blender</strong>.
+          Ik ben <strong>Dauwe</strong>, 5GWIA-student en bouwer. Voor mijn eigen studieworkflow ontwikkelde ik <strong>Gemini Turbo Scribe</strong> (een token-efficiënte Obsidian AI-plugin in TypeScript). Daarnaast bouw ik een <strong>Roblox RTS-game</strong> (<em>Frontline Empires</em>), een computer-vision <strong>BSS macro in Python</strong> en 3D-assets in <strong>Blender</strong>.
         </p>
 
         <div class="spec-strip">
           <div class="spec-cell">
             <div class="spec-k">Project 01</div>
-            <div class="spec-v">Roblox RTS</div>
+            <div class="spec-v">Turbo Scribe</div>
           </div>
           <div class="spec-cell">
             <div class="spec-k">Project 02</div>
-            <div class="spec-v">Py + OpenCV</div>
+            <div class="spec-v">Roblox RTS</div>
           </div>
           <div class="spec-cell">
             <div class="spec-k">Koffie vandaag</div>
@@ -62,7 +62,7 @@
       <!-- INTERACTIEVE CLI -->
       <div class="hero-right">
         <div class="panel-bar">
-          <span>DEV_CONSOLE // dadaverver2</span>
+          <span>DEV_CONSOLE // dauwe@5gwia</span>
           <span id="clockSpan">--:--:--</span>
         </div>
         <div class="repl-out" id="replOut">
@@ -71,9 +71,11 @@
         </div>
         <div class="repl-cmds">
           <button class="cmd-chip" onclick="execCmd('help')">help</button>
+          <button class="cmd-chip" onclick="execCmd('turbo')">turbo</button>
           <button class="cmd-chip" onclick="execCmd('roblox')">roblox</button>
           <button class="cmd-chip" onclick="execCmd('bss')">bss</button>
           <button class="cmd-chip" onclick="execCmd('blender')">blender</button>
+          <button class="cmd-chip" onclick="execCmd('study')">study</button>
           <button class="cmd-chip" onclick="execCmd('coffee')">+coffee</button>
         </div>
         <div class="repl-input-wrap">
@@ -358,7 +360,9 @@
     let coffees = 3;
 
     const cmdMap = {
-      help: "cmds: <span class='c-acc'>roblox</span>, <span class='c-acc'>bss</span>, <span class='c-acc'>blender</span>, <span class='c-acc'>coffee</span>, <span class='c-acc'>clear</span>",
+      help: "cmds: <span class='c-acc'>turbo</span>, <span class='c-acc'>roblox</span>, <span class='c-acc'>bss</span>, <span class='c-acc'>blender</span>, <span class='c-acc'>study</span>, <span class='c-acc'>coffee</span>, <span class='c-acc'>clear</span>",
+      turbo: "[turbo] Gemini Turbo Scribe v1.4.0: parallel tool calling, multi-provider (Gemini/OpenAI/Ollama/Claude), 40s 429 countdown & Obsidian Keychain.",
+      study: "[5GWIA] Obsidian studievault (Biologie, Geschiedenis, Filosofie, Grieks, Wiskunde) — samenvatten & oefenvragen geautomatiseerd.",
       roblox: "[roblox] Hex-grid & squad cover logic actief. Nu bezig met turret CFrame rotatie.",
       bss: "[bss] Python + OpenCV draait stabiel in Pine Tree Forest (~85B/hr piek).",
       blender: "[blender] Laatste export: medium_tank.fbx (680 tris, vertex-colored).",
