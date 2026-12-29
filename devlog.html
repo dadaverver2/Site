@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>dadaverver2 — devlog</title>
-  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
@@ -15,13 +15,13 @@
         dadaverver2
       </a>
       <nav class="nav-links">
-        <a href="/index.html" class="nav-ext">home</a>
-        <a href="/units.html" class="nav-ext">units</a>
-        <a href="/macro.html" class="nav-ext">macro</a>
-        <a href="/lab.html" class="nav-ext">lab</a>
-        <a href="/setup.html" class="nav-ext">setup</a>
-        <a href="/devlog.html" class="active">devlog</a>
-        <a href="/contact.html" class="nav-ext">contact</a>
+        <a href="index.html" class="nav-ext">home</a>
+        <a href="units.html" class="nav-ext">units</a>
+        <a href="macro.html" class="nav-ext">macro</a>
+        <a href="lab.html" class="nav-ext">lab</a>
+        <a href="setup.html" class="nav-ext">setup</a>
+        <a href="devlog.html" class="active">devlog</a>
+        <a href="contact.html" class="nav-ext">contact</a>
         <button class="mode-btn" id="modeToggle" onclick="toggleMode()">mode: dark</button>
       </nav>
     </div>
@@ -41,6 +41,7 @@
 
       <div class="filter-bar">
         <button class="filter-btn active" onclick="setFilter('all', this)">ALL</button>
+        <button class="filter-btn" onclick="setFilter('turbo', this)">00.TURBO_SCRIBE</button>
         <button class="filter-btn" onclick="setFilter('roblox', this)">01.ROBLOX_RTS</button>
         <button class="filter-btn" onclick="setFilter('bss', this)">02.BSS_MACRO</button>
         <button class="filter-btn" onclick="setFilter('blender', this)">03.BLENDER_3D</button>
@@ -122,12 +123,14 @@
       { col: "doing", cat: "bss", tag: "[BSS_MACRO]", title: "OpenCV Token Scan v2", desc: "Snellere template matching voor Focus-, Haste- en Precision-tokens met minder CPU-gebruik." },
       { col: "doing", cat: "blender", tag: "[BLENDER_3D]", title: "Medium Tank Turret Origin", desc: "Losse koepel exporteren met gecentreerd draaipunt voor Roblox CFrame-rotatie." },
 
+      { col: "done", cat: "turbo", tag: "[TURBO_SCRIBE]", title: "Gemini Turbo Scribe v1.4.0", desc: "Parallel tool calling, multi-provider (Gemini/OpenAI/Ollama/Claude), 40s 429 countdown, @/ slash-autocomplete, audio-transcriptie & Obsidian Keychain." },
       { col: "done", cat: "roblox", tag: "[ROBLOX_RTS]", title: "Sector Economie Systeem", desc: "Veroverde sectoren genereren continu Mankracht en Brandstof." },
       { col: "done", cat: "bss", tag: "[BSS_MACRO]", title: "Discord Webhook Stats", desc: "Automatische uur-rapportage met honey/uur en aantal bag-conversies." },
       { col: "done", cat: "blender", tag: "[BLENDER_3D]", title: "Hex Terrein Set v1", desc: "Bos-, loopgraaf- en brandstofdepot-tegels onder de 300 tris per mesh." }
     ];
 
     const logs = [
+      { cat: "turbo", meta: "TYPESCRIPT // v1.4.0", title: "Gemini Turbo Scribe gelanceerd", desc: "Eigen Obsidian AI-plugin met parallelle tool calling, map-context, 40s cooldown countdown, Canvas/Templates & multi-provider support." },
       { cat: "roblox", meta: "ROBLOX // v0.4.2", title: "Tank-turret volgt nu vijandelijk doelwit", desc: "CFrame-rotatie in LuaU aangepast zodat de koepel soepel meedraait terwijl de romp rijdt." },
       { cat: "bss", meta: "PYTHON // v1.8.0", title: "Drift-correctie in Pine Tree Forest", desc: "Via mss + OpenCV controleert het script elke 10s de randen van het veld en stuurt direct bij." },
       { cat: "blender", meta: "BLENDER // PACK_03", title: "5 modulaire loopgraaf-tegels afgerond", desc: "Gebruik gemaakt van vertex colors zodat er geen losse textures geladen hoeven te worden." },
